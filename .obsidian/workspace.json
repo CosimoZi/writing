@@ -15,7 +15,10 @@
               "state": {
                 "file": "窃国游戏/2. 第二幕 星刺入泪，我悬于血.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "2. 第二幕 星刺入泪，我悬于血"
@@ -31,8 +34,7 @@
               "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -209,7 +211,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "94e521328c5ad0df",
+  "active": "1e479b69b1d468f7",
   "lastOpenFiles": [
     "窃国游戏/2. 第二幕 星刺入泪，我悬于血.md",
     "窃国游戏/对话备份/28_2026-12-25_Ep10帕斯卡家 从桨手之歌到伽利略的《对话》.md",
